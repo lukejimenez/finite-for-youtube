@@ -27,7 +27,7 @@ If you lower the number of videos, today's list is trimmed to match. If you rais
 ## Install
 Requires **Firefox on desktop, version 140 or newer**. It does not work in Chrome, Safari, Edge, or Firefox on phones.
 
-You can install it from the Firefox Add-ons store once this release is listed. Until then, run it from source (below). An older signed build, 1.0.0 under the previous name "Nine a Day," is in the `releases` folder. It does not have the settings panel or the other changes listed here.
+Install it from the [Firefox Add-ons store](https://addons.mozilla.org/en-US/firefox/addon/finite-for-youtube/). You can also run it from source (below). The older 1.0.0 build under the previous name "Nine a Day," in the `releases` folder, is no longer signed and won't install in regular Firefox. It also lacks the settings panel and the other changes listed here.
 
 ## Running from source
 1. Open `about:debugging#/runtime/this-firefox`
